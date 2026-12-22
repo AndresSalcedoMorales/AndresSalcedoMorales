@@ -1,7 +1,7 @@
 <!-- Encabezado Institucional -->
 <div align="center">
 
-# [Tu Nombre y Apellido]
+# Andrés Salcedo Morales
 
 **Desarrollador Full-Stack en Práctica · Departamento de Informática**  
 Municipalidad de Las Condes · Estudiante de Duoc UC
